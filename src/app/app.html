@@ -1,0 +1,28 @@
+
+<router-outlet />
+
+<h1>Formulario de Registro de usuarios</h1>
+<form [formGroup]="register_form" (ngSubmit)="submitRegisterForm()"> 
+  <div> 
+    <lebel for="name">Ingrese Nombre: </lebel>
+    <input type="text" formControlName="name" id="name"> 
+  </div>
+
+  <div> 
+    <lebel for="email">Ingrese Email: </lebel>
+    <input type="email" formControlName="email" id="email">
+  </div>
+
+  <div> 
+    <lebel for="password">Ingrese Contraseña: </lebel>
+    <input type="password" formControlName="password">
+  </div>
+
+  <div> 
+    <lebel for="edad">Ingrese Edad: </lebel>
+    <input type="number" formControlName="edad" id="edad">
+  </div>
+
+
+  <button type="submit">Registrar</button>
+</form>
