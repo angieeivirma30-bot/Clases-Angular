@@ -1,28 +1,46 @@
 
-<router-outlet />
+<!--<router-outlet />-->
 
-<h1>Formulario de Registro de usuarios</h1>
-<form [formGroup]="register_form" (ngSubmit)="submitRegisterForm()"> 
-  <div> 
-    <lebel for="name">Ingrese Nombre: </lebel>
-    <input type="text" formControlName="name" id="name"> 
-  </div>
+<app-registro></app-registro>
 
-  <div> 
-    <lebel for="email">Ingrese Email: </lebel>
-    <input type="email" formControlName="email" id="email">
-  </div>
+<!--
+<h1> Registro de usuarios </h1>
+<h2> Complete el siguiente formulario para registrarse </h2>
+<br>
+<h2>Descripción Este formulario recopila datos de los usuarios</h2>
+<br>
+<form [formGroup]="register_form" (ngSubmit)="submitRegisterForms()">
+<div>
+  <label for="name">Ingrese su Nombre:</label>
+  <input 
+  type="text" 
+  formControlName="name"
+  id="name" 
+  >
+  <span>  {{ getRegisterFormError('name') }}</span>
+</div>
 
-  <div> 
-    <lebel for="password">Ingrese Contraseña: </lebel>
-    <input type="password" formControlName="password">
-  </div>
+<div>
+  <label for="email">Ingrese su Email:</label>
+  <input type="email" formControlName="email" id="email" >
+   <span>  {{ getRegisterFormError('email') }}</span>
+</div>
 
-  <div> 
-    <lebel for="edad">Ingrese Edad: </lebel>
-    <input type="number" formControlName="edad" id="edad">
-  </div>
+<div>
+  <label for="mensaje">Ingrese su Mensaje:</label>
+  <input type="text" formControlName="mensaje" id="mensaje" >
+  <span>  {{ getRegisterFormError('mensaje') }}</span>
+</div>
 
-
+<div>
+  <label for="password">Ingrese su Password:</label>
+  <input type="password" formControlName="password" id="password" >
+    <span>  {{ getRegisterFormError('password') }}</span>
+</div>
+<div>
+  <label for="edad">Ingrese su Edad:</label>
+  <input type="number" formControlName="edad" id="edad" >
+</div>  
   <button type="submit">Registrar</button>
 </form>
+-->

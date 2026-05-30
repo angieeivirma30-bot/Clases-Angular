@@ -1,0 +1,38 @@
+
+<h1> Registro de usuarios </h1>
+<h2> Complete el siguiente formulario para registrarse </h2>
+<br>
+<h2>Descripción Este formulario recopila datos de los usuarios, principalmente debe ingresar los datos obligatorios</h2>
+<br>
+<form [formGroup]="register_form" (ngSubmit)="submitRegisterForms()">
+<div>
+  <label for="name">Ingrese su Nombre:</label>
+  <input 
+  type="text" 
+  formControlName="name"
+  id="name" 
+  >
+  <span *ngIf="getRegisterFormError('name')">  {{ getRegisterFormError('name') }}</span>
+</div>
+
+<div>
+  <label for="email">Ingrese su Email:</label>
+  <input type="email" 
+  formControlName="email" 
+  id="email" >
+  <span *ngIf="getRegisterFormError('email')">  {{ getRegisterFormError('email') }}</span>
+</div>
+
+<div>
+  <label for="mensaje">Ingrese su Mensaje:</label>
+  <input type="text" 
+  formControlName="mensaje" 
+  id="mensaje" >
+  <span *ngIf="getRegisterFormError('mensaje')">  {{ getRegisterFormError('mensaje') }}</span>
+</div>
+
+
+
+  <button type="submit" [disabled]="register_form.invalid">Registrar</button>
+</form>
+
